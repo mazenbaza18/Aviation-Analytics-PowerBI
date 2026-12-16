@@ -33,7 +33,7 @@ Graduation Project/
 │   └── airline_safety_summary.xlsx                # 558 carrier safety reconciliation audit
 ├── 02_Documentation/                              # Specifications & comprehensive project reports
 │   ├── Final Project.pdf                          # Original project requirements & specification
-│   ├── Aviation_Analytics_Graduation_Report.docx  # Full end-to-end pipeline Word report
+│   ├── AEROLYTICS_Graduation_Report.docx          # Full end-to-end pipeline Word report
 │   └── Project_Documentation_Report.md            # Technical & analytical markdown report
 ├── .gitignore                                     # Excludes temporary lock files & OS junk
 └── README.md                                      # Project overview & repository guide
@@ -96,4 +96,4 @@ Graduation Project/
 
 1. Download or clone this repository and open **`Graduation project V2.pbix`** in **Microsoft Power BI Desktop**.
 2. Power Query points to the Excel workbooks inside **`01_Data/`**. If you move the folder, update the source path in **Transform data → Data source settings**.
-3. Full technical and pipeline documentation is available in **`02_Documentation/Aviation_Analytics_Graduation_Report.docx`** and **`02_Documentation/Project_Documentation_Report.md`**.
+3. Full technical and pipeline documentation is available in **`02_Documentation/AEROLYTICS_Graduation_Report.docx`** and **`02_Documentation/Project_Documentation_Report.md`**.
