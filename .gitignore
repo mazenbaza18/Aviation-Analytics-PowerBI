@@ -1,0 +1,11 @@
+# Excel & Word temporary lock files
+~$*.xlsx
+~$*.docx
+
+# OS & Python junk
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+__pycache__/
+*.pyc
